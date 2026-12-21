@@ -3,6 +3,8 @@
 GitHub Reorder README is a Tampermonkey userscript that shows a repository's README above its file list.
 It also adds a button to collapse the README when you want to get to the code.
 
+![A repository page switching between GitHub's normal layout and the script's layout, where the README moves above the file list](assets/reorder.gif)
+
 > [!WARNING]
 > This script depends on GitHub's page structure, so a GitHub redesign may break it.
 > If that happens, pages should return to GitHub's normal layout.
@@ -23,6 +25,8 @@ Open any repository's main page. The README appears first, with the file list be
 
 Use the arrow button at the right end of the README's tab bar to collapse or expand it.
 The tab bar stays visible while you scroll, so you can collapse a long README from anywhere in it.
+
+![Clicking the arrow button collapses the README to its tab bar and brings the file list into view. Clicking it again expands the README.](assets/collapse.gif)
 
 - Your choice is remembered and applies to every repository.
 - A link to a README tab or heading expands the README without changing your saved choice.
